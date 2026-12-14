@@ -1,0 +1,7 @@
+{
+ "endpoint": "https://api.ocr.space/parse/image",
+ "key": "K8791313943647188957",
+ "engine": "2",
+ "maxBytes": 1000000,
+ "dailyLimit": 100
+}
